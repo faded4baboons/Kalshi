@@ -6726,10 +6726,14 @@
   {
    "t": "2026-12-01T14:45:03Z",
    "v": 971.85
+  },
+  {
+   "t": "2026-12-02T12:55:52Z",
+   "v": 971.85
   }
  ],
  "news": {
-  "ran_at": "2026-12-01T14:45:02Z",
+  "ran_at": "2026-12-02T12:55:51Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
@@ -6737,5 +6741,5 @@
  },
  "board": [],
  "status": "Running normally",
- "last_run": "2026-12-01T14:45:03Z"
+ "last_run": "2026-12-02T12:55:52Z"
 }
