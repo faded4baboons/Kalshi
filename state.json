@@ -1,44 +1,44 @@
 {
- "bank": 971.8474699999997,
+ "bank": 969.8395399999997,
  "open": [
   {
-   "ticker": "KXHIGHTPHX-26DEC01-T79",
-   "label": "Tue Dec 01: 78\u00b0 or below",
+   "ticker": "KXHIGHTPHX-26DEC04-T64",
+   "label": "Fri Dec 04: 63\u00b0 or below",
    "side": "YES",
-   "cost": 0.02,
-   "fee": 0.0013720000000000002,
+   "cost": 0.06,
+   "fee": 0.003948,
    "qty": 10,
-   "model_p": 0.7679365583527855,
-   "edge": 0.7465645583527855,
+   "model_p": 0.17368544622283297,
+   "edge": 0.10973744622283296,
    "bias": 0.0,
    "spread": 2.0,
-   "opened_at": "2026-11-30T23:33:22Z"
+   "opened_at": "2026-12-03T15:42:10Z"
   },
   {
-   "ticker": "KXHIGHTPHX-26DEC01-B83.5",
-   "label": "Tue Dec 01: 83\u00b0 to 84\u00b0",
+   "ticker": "KXHIGHTPHX-26DEC04-B68.5",
+   "label": "Fri Dec 04: 68\u00b0 to 69\u00b0",
    "side": "NO",
-   "cost": 0.76,
-   "fee": 0.012768,
+   "cost": 0.59,
+   "fee": 0.016933000000000004,
    "qty": 10,
-   "model_p": 0.01,
-   "edge": 0.21723199999999998,
+   "model_p": 0.19330189878386206,
+   "edge": 0.19976510121613797,
    "bias": 0.0,
    "spread": 2.0,
-   "opened_at": "2026-11-30T23:33:22Z"
+   "opened_at": "2026-12-03T15:42:10Z"
   },
   {
-   "ticker": "KXHIGHTPHX-26DEC01-B81.5",
-   "label": "Tue Dec 01: 81\u00b0 to 82\u00b0",
-   "side": "NO",
-   "cost": 0.39,
-   "fee": 0.016653,
+   "ticker": "KXHIGHTPHX-26DEC04-B64.5",
+   "label": "Fri Dec 04: 64\u00b0 to 65\u00b0",
+   "side": "YES",
+   "cost": 0.06,
+   "fee": 0.003948,
    "qty": 10,
-   "model_p": 0.04391546732670262,
-   "edge": 0.5494315326732974,
+   "model_p": 0.2570709850580917,
+   "edge": 0.19312298505809172,
    "bias": 0.0,
    "spread": 2.0,
-   "opened_at": "2026-11-30T23:33:22Z"
+   "opened_at": "2026-12-03T15:42:10Z"
   }
  ],
  "closed": [
@@ -4954,9 +4954,102 @@
    "pnl": 4.02948,
    "result": "no",
    "closed_at": "2026-12-01T14:45:02Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC01-T79",
+   "label": "Tue Dec 01: 78\u00b0 or below",
+   "side": "YES",
+   "cost": 0.02,
+   "fee": 0.0013720000000000002,
+   "qty": 10,
+   "model_p": 0.7679365583527855,
+   "edge": 0.7465645583527855,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-11-30T23:33:22Z",
+   "won": false,
+   "pnl": -0.21372000000000002,
+   "result": "no",
+   "closed_at": "2026-12-03T15:42:09Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC01-B83.5",
+   "label": "Tue Dec 01: 83\u00b0 to 84\u00b0",
+   "side": "NO",
+   "cost": 0.76,
+   "fee": 0.012768,
+   "qty": 10,
+   "model_p": 0.01,
+   "edge": 0.21723199999999998,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-11-30T23:33:22Z",
+   "won": true,
+   "pnl": 2.2723199999999997,
+   "result": "no",
+   "closed_at": "2026-12-03T15:42:09Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC01-B81.5",
+   "label": "Tue Dec 01: 81\u00b0 to 82\u00b0",
+   "side": "NO",
+   "cost": 0.39,
+   "fee": 0.016653,
+   "qty": 10,
+   "model_p": 0.04391546732670262,
+   "edge": 0.5494315326732974,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-11-30T23:33:22Z",
+   "won": false,
+   "pnl": -4.06653,
+   "result": "yes",
+   "closed_at": "2026-12-03T15:42:09Z"
   }
  ],
  "log": [
+  {
+   "t": "2026-12-03T15:42:10Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 YES at 6\u00a2, Fri Dec 04: 64\u00b0 to 65\u00b0 (edge +19.3\u00a2)",
+   "amt": "-$0.60",
+   "cls": "pos"
+  },
+  {
+   "t": "2026-12-03T15:42:10Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 NO at 59\u00a2, Fri Dec 04: 68\u00b0 to 69\u00b0 (edge +20.0\u00a2)",
+   "amt": "-$5.90",
+   "cls": "neg"
+  },
+  {
+   "t": "2026-12-03T15:42:10Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 YES at 6\u00a2, Fri Dec 04: 63\u00b0 or below (edge +11.0\u00a2)",
+   "amt": "-$0.60",
+   "cls": "pos"
+  },
+  {
+   "t": "2026-12-03T15:42:09Z",
+   "agent": "Betting",
+   "text": "Lost NO on Tue Dec 01: 81\u00b0 to 82\u00b0",
+   "amt": "-$4.07",
+   "cls": "neg"
+  },
+  {
+   "t": "2026-12-03T15:42:09Z",
+   "agent": "Betting",
+   "text": "Won NO on Tue Dec 01: 83\u00b0 to 84\u00b0",
+   "amt": "+$2.27",
+   "cls": "pos"
+  },
+  {
+   "t": "2026-12-03T15:42:09Z",
+   "agent": "Betting",
+   "text": "Lost YES on Tue Dec 01: 78\u00b0 or below",
+   "amt": "-$0.21",
+   "cls": "neg"
+  },
   {
    "t": "2026-12-01T14:45:02Z",
    "agent": "Betting",
@@ -5333,48 +5426,6 @@
    "agent": "Betting",
    "text": "Paper bought 10 YES at 3\u00a2, Tue Nov 24: 71\u00b0 or below (edge +72.6\u00a2)",
    "amt": "-$0.30",
-   "cls": "pos"
-  },
-  {
-   "t": "2026-11-23T18:37:49Z",
-   "agent": "Betting",
-   "text": "Lost NO on Sun Nov 22: 73\u00b0 to 74\u00b0",
-   "amt": "-$3.76",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-11-23T18:37:49Z",
-   "agent": "Betting",
-   "text": "Lost YES on Sun Nov 22: 70\u00b0 or below",
-   "amt": "-$0.32",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-11-22T18:16:02Z",
-   "agent": "Betting",
-   "text": "Paper bought 10 NO at 46\u00a2, Mon Nov 23: 68\u00b0 to 69\u00b0 (edge +38.1\u00a2)",
-   "amt": "-$4.60",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-11-22T18:16:02Z",
-   "agent": "Betting",
-   "text": "Paper bought 10 NO at 60\u00a2, Mon Nov 23: 70\u00b0 to 71\u00b0 (edge +35.3\u00a2)",
-   "amt": "-$6.00",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-11-22T18:16:02Z",
-   "agent": "Betting",
-   "text": "Paper bought 10 YES at 6\u00a2, Mon Nov 23: 67\u00b0 or below (edge +76.2\u00a2)",
-   "amt": "-$0.60",
-   "cls": "pos"
-  },
-  {
-   "t": "2026-11-22T18:16:02Z",
-   "agent": "Betting",
-   "text": "Won NO on Sat Nov 21: 67\u00b0 to 68\u00b0",
-   "amt": "+$4.63",
    "cls": "pos"
   }
  ],
@@ -6730,16 +6781,87 @@
   {
    "t": "2026-12-02T12:55:52Z",
    "v": 971.85
+  },
+  {
+   "t": "2026-12-03T15:42:10Z",
+   "v": 969.84
   }
  ],
  "news": {
-  "ran_at": "2026-12-02T12:55:51Z",
+  "ran_at": "2026-12-03T15:42:09Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
   "source": null
  },
- "board": [],
+ "board": [
+  {
+   "label": "Fri Dec 04: 68\u00b0 to 69\u00b0",
+   "p": 0.1933,
+   "ya": 0.47,
+   "na": 0.59,
+   "ey": -0.2941,
+   "en": 0.1998,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Fri Dec 04: 64\u00b0 to 65\u00b0",
+   "p": 0.2571,
+   "ya": 0.06,
+   "na": 0.96,
+   "ey": 0.1931,
+   "en": -0.2198,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Fri Dec 04: 63\u00b0 or below",
+   "p": 0.1737,
+   "ya": 0.06,
+   "na": 0.95,
+   "ey": 0.1097,
+   "en": -0.127,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Fri Dec 04: 72\u00b0 or above",
+   "p": 0.0137,
+   "ya": 0.01,
+   "na": 1.0,
+   "ey": 0.003,
+   "en": -0.0137,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Fri Dec 04: 70\u00b0 to 71\u00b0",
+   "p": 0.0696,
+   "ya": 0.13,
+   "na": 0.93,
+   "ey": -0.0683,
+   "en": -0.0041,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Fri Dec 04: 66\u00b0 to 67\u00b0",
+   "p": 0.2926,
+   "ya": 0.34,
+   "na": 0.72,
+   "ey": -0.0631,
+   "en": -0.0268,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  }
+ ],
  "status": "Running normally",
- "last_run": "2026-12-02T12:55:52Z"
+ "last_run": "2026-12-03T15:42:10Z"
 }
