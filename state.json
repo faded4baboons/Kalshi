@@ -78,6 +78,32 @@
    "bias": 0.0,
    "spread": 2.0,
    "opened_at": "2026-12-18T18:16:53Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC19-B72.5",
+   "label": "Sat Dec 19: 72\u00b0 to 73\u00b0",
+   "side": "NO",
+   "cost": 0.69,
+   "fee": 0.014973000000000004,
+   "qty": 10,
+   "model_p": 0.04697456582865117,
+   "edge": 0.24805243417134892,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-12-18T22:18:11Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC19-B70.5",
+   "label": "Sat Dec 19: 70\u00b0 to 71\u00b0",
+   "side": "YES",
+   "cost": 0.02,
+   "fee": 0.0013720000000000002,
+   "qty": 10,
+   "model_p": 0.2049378510291336,
+   "edge": 0.1835658510291336,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-12-18T22:18:11Z"
   }
  ],
  "closed": [
@@ -5847,6 +5873,20 @@
  ],
  "log": [
   {
+   "t": "2026-12-18T22:18:11Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 YES at 2\u00a2, Sat Dec 19: 70\u00b0 to 71\u00b0 (edge +18.4\u00a2)",
+   "amt": "-$0.20",
+   "cls": "pos"
+  },
+  {
+   "t": "2026-12-18T22:18:11Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 NO at 69\u00a2, Sat Dec 19: 72\u00b0 to 73\u00b0 (edge +24.8\u00a2)",
+   "amt": "-$6.90",
+   "cls": "neg"
+  },
+  {
    "t": "2026-12-18T18:16:53Z",
    "agent": "Betting",
    "text": "Paper bought 10 NO at 48\u00a2, Sat Dec 19: 74\u00b0 to 75\u00b0 (edge +49.3\u00a2)",
@@ -6251,20 +6291,6 @@
    "text": "Paper bought 10 YES at 5\u00a2, Thu Dec 10: 69\u00b0 or below (edge +67.9\u00a2)",
    "amt": "-$0.50",
    "cls": "pos"
-  },
-  {
-   "t": "2026-12-09T15:16:52Z",
-   "agent": "Betting",
-   "text": "Lost YES on Tue Dec 08: 66\u00b0 to 67\u00b0",
-   "amt": "-$0.64",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-12-09T15:16:52Z",
-   "agent": "Betting",
-   "text": "Lost NO on Tue Dec 08: 68\u00b0 to 69\u00b0",
-   "amt": "-$5.47",
-   "cls": "neg"
   }
  ],
  "equity": [
@@ -7763,10 +7789,14 @@
   {
    "t": "2026-12-18T18:16:53Z",
    "v": 966.27
+  },
+  {
+   "t": "2026-12-18T22:18:11Z",
+   "v": 966.27
   }
  ],
  "news": {
-  "ran_at": "2026-12-18T18:16:52Z",
+  "ran_at": "2026-12-18T22:18:10Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
@@ -7780,28 +7810,28 @@
    "na": 1.0,
    "ey": 0.7329,
    "en": -0.7435,
-   "held": false,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Sat Dec 19: 74\u00b0 to 75\u00b0",
    "p": 0.01,
-   "ya": 0.55,
-   "na": 0.48,
-   "ey": -0.5573,
-   "en": 0.4925,
-   "held": false,
+   "ya": 0.57,
+   "na": 0.45,
+   "ey": -0.5772,
+   "en": 0.5227,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Sat Dec 19: 72\u00b0 to 73\u00b0",
    "p": 0.047,
-   "ya": 0.37,
-   "na": 0.68,
-   "ey": -0.3393,
-   "en": 0.2578,
+   "ya": 0.32,
+   "na": 0.69,
+   "ey": -0.2883,
+   "en": 0.2481,
    "held": false,
    "bias": 0.0,
    "spread": 2.0
@@ -7809,9 +7839,9 @@
   {
    "label": "Sat Dec 19: 70\u00b0 to 71\u00b0",
    "p": 0.2049,
-   "ya": 0.04,
+   "ya": 0.02,
    "na": 0.99,
-   "ey": 0.1622,
+   "ey": 0.1836,
    "en": -0.1956,
    "held": false,
    "bias": 0.0,
@@ -7821,19 +7851,19 @@
    "label": "Sat Dec 19: 76\u00b0 to 77\u00b0",
    "p": 0.01,
    "ya": 0.13,
-   "na": 0.9,
+   "na": 0.88,
    "ey": -0.1279,
-   "en": 0.0837,
-   "held": false,
+   "en": 0.1026,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Sat Dec 19: 78\u00b0 or above",
    "p": 0.01,
-   "ya": 0.03,
+   "ya": 0.02,
    "na": 0.99,
-   "ey": -0.022,
+   "ey": -0.0114,
    "en": -0.0007,
    "held": false,
    "bias": 0.0,
@@ -7841,5 +7871,5 @@
   }
  ],
  "status": "Running normally",
- "last_run": "2026-12-18T18:16:53Z"
+ "last_run": "2026-12-18T22:18:11Z"
 }
