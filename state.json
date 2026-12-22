@@ -8043,10 +8043,14 @@
   {
    "t": "2026-12-22T17:25:35Z",
    "v": 965.36
+  },
+  {
+   "t": "2026-12-22T22:18:21Z",
+   "v": 965.36
   }
  ],
  "news": {
-  "ran_at": "2026-12-22T17:25:34Z",
+  "ran_at": "2026-12-22T22:18:19Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
@@ -8055,33 +8059,33 @@
  "board": [
   {
    "label": "Wed Dec 23: 54\u00b0 to 55\u00b0",
-   "p": 0.1904,
-   "ya": 0.57,
-   "na": 0.47,
-   "ey": -0.3967,
-   "en": 0.3221,
-   "held": false,
+   "p": 0.1491,
+   "ya": 0.54,
+   "na": 0.49,
+   "ey": -0.4083,
+   "en": 0.3434,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Wed Dec 23: 53\u00b0 or below",
-   "p": 0.7537,
-   "ya": 0.42,
-   "na": 0.62,
-   "ey": 0.3167,
-   "en": -0.3902,
-   "held": false,
+   "p": 0.8182,
+   "ya": 0.48,
+   "na": 0.54,
+   "ey": 0.3207,
+   "en": -0.3755,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Wed Dec 23: 56\u00b0 to 57\u00b0",
-   "p": 0.0492,
-   "ya": 0.11,
-   "na": 0.92,
-   "ey": -0.0677,
-   "en": 0.0257,
+   "p": 0.03,
+   "ya": 0.05,
+   "na": 0.96,
+   "ey": -0.0233,
+   "en": 0.0073,
    "held": false,
    "bias": 0.0,
    "spread": 2.0
@@ -8111,9 +8115,9 @@
   {
    "label": "Wed Dec 23: 58\u00b0 to 59\u00b0",
    "p": 0.01,
-   "ya": 0.02,
+   "ya": 0.01,
    "na": 1.0,
-   "ey": -0.0114,
+   "ey": -0.0007,
    "en": -0.01,
    "held": false,
    "bias": 0.0,
@@ -8121,5 +8125,5 @@
   }
  ],
  "status": "Running normally",
- "last_run": "2026-12-22T17:25:35Z"
+ "last_run": "2026-12-22T22:18:21Z"
 }
