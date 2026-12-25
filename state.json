@@ -8177,83 +8177,20 @@
   {
    "t": "2026-12-24T22:07:04Z",
    "v": 952.34
+  },
+  {
+   "t": "2026-12-25T02:42:39Z",
+   "v": 952.34
   }
  ],
  "news": {
-  "ran_at": "2026-12-24T22:07:03Z",
+  "ran_at": "2026-12-25T02:42:37Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
   "source": null
  },
- "board": [
-  {
-   "label": "Fri Dec 25: 61\u00b0 or below",
-   "p": 0.8545,
-   "ya": 0.02,
-   "na": 0.99,
-   "ey": 0.8332,
-   "en": -0.8452,
-   "held": true,
-   "bias": 0.0,
-   "spread": 2.0
-  },
-  {
-   "label": "Fri Dec 25: 62\u00b0 to 63\u00b0",
-   "p": 0.1245,
-   "ya": 0.55,
-   "na": 0.46,
-   "ey": -0.4428,
-   "en": 0.3981,
-   "held": true,
-   "bias": 0.0,
-   "spread": 2.0
-  },
-  {
-   "label": "Fri Dec 25: 64\u00b0 to 65\u00b0",
-   "p": 0.0197,
-   "ya": 0.43,
-   "na": 0.61,
-   "ey": -0.4275,
-   "en": 0.3537,
-   "held": true,
-   "bias": 0.0,
-   "spread": 2.0
-  },
-  {
-   "label": "Fri Dec 25: 66\u00b0 to 67\u00b0",
-   "p": 0.01,
-   "ya": 0.03,
-   "na": 0.98,
-   "ey": -0.022,
-   "en": 0.0086,
-   "held": false,
-   "bias": 0.0,
-   "spread": 2.0
-  },
-  {
-   "label": "Fri Dec 25: 70\u00b0 or above",
-   "p": 0.01,
-   "ya": 0.01,
-   "na": 1.0,
-   "ey": -0.0007,
-   "en": -0.01,
-   "held": false,
-   "bias": 0.0,
-   "spread": 2.0
-  },
-  {
-   "label": "Fri Dec 25: 68\u00b0 to 69\u00b0",
-   "p": 0.01,
-   "ya": 0.01,
-   "na": 1.0,
-   "ey": -0.0007,
-   "en": -0.01,
-   "held": false,
-   "bias": 0.0,
-   "spread": 2.0
-  }
- ],
- "status": "Running normally",
- "last_run": "2026-12-24T22:07:04Z"
+ "board": [],
+ "status": "Market scan error: 502 Server Error: Bad Gateway for url: https://ensemble-api.open-meteo.com/v1/ensemble?latitude=33.4342&longitude=-112.0116&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FPhoenix&models=gfs_seamless&forecast_days=4",
+ "last_run": "2026-12-25T02:42:39Z"
 }
