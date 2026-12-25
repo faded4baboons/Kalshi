@@ -8240,10 +8240,14 @@
   {
    "t": "2026-12-25T17:09:16Z",
    "v": 950.18
+  },
+  {
+   "t": "2026-12-25T22:04:04Z",
+   "v": 950.18
   }
  ],
  "news": {
-  "ran_at": "2026-12-25T17:09:15Z",
+  "ran_at": "2026-12-25T22:04:04Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
@@ -8252,55 +8256,44 @@
  "board": [
   {
    "label": "Sat Dec 26: 65\u00b0 or below",
-   "p": 0.8834,
-   "ya": 0.03,
+   "p": 0.9019,
+   "ya": 0.02,
    "na": 0.99,
-   "ey": 0.8514,
-   "en": -0.8741,
-   "held": false,
+   "ey": 0.8805,
+   "en": -0.8926,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Sat Dec 26: 68\u00b0 to 69\u00b0",
-   "p": 0.0145,
-   "ya": 0.61,
+   "p": 0.0114,
+   "ya": 0.6,
    "na": 0.45,
-   "ey": -0.6122,
-   "en": 0.5182,
-   "held": false,
+   "ey": -0.6054,
+   "en": 0.5213,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Sat Dec 26: 70\u00b0 to 71\u00b0",
    "p": 0.01,
-   "ya": 0.2,
-   "na": 0.85,
-   "ey": -0.2012,
-   "en": 0.1311,
-   "held": false,
+   "ya": 0.29,
+   "na": 0.76,
+   "ey": -0.2944,
+   "en": 0.2172,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Sat Dec 26: 66\u00b0 to 67\u00b0",
-   "p": 0.1012,
-   "ya": 0.25,
-   "na": 0.83,
-   "ey": -0.1619,
-   "en": 0.0589,
-   "held": false,
-   "bias": 0.0,
-   "spread": 2.0
-  },
-  {
-   "label": "Sat Dec 26: 72\u00b0 to 73\u00b0",
-   "p": 0.01,
-   "ya": 0.05,
-   "na": 0.98,
-   "ey": -0.0433,
-   "en": 0.0086,
+   "p": 0.0861,
+   "ya": 0.17,
+   "na": 0.87,
+   "ey": -0.0938,
+   "en": 0.036,
    "held": false,
    "bias": 0.0,
    "spread": 2.0
@@ -8315,8 +8308,19 @@
    "held": false,
    "bias": 0.0,
    "spread": 2.0
+  },
+  {
+   "label": "Sat Dec 26: 72\u00b0 to 73\u00b0",
+   "p": 0.01,
+   "ya": 0.02,
+   "na": 0.99,
+   "ey": -0.0114,
+   "en": -0.0007,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
   }
  ],
  "status": "Running normally",
- "last_run": "2026-12-25T17:09:16Z"
+ "last_run": "2026-12-25T22:04:04Z"
 }
