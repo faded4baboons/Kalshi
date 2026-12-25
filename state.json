@@ -8181,16 +8181,20 @@
   {
    "t": "2026-12-25T02:42:39Z",
    "v": 952.34
+  },
+  {
+   "t": "2026-12-25T09:57:02Z",
+   "v": 952.34
   }
  ],
  "news": {
-  "ran_at": "2026-12-25T02:42:37Z",
+  "ran_at": "2026-12-25T09:57:01Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
   "source": null
  },
  "board": [],
- "status": "Market scan error: 502 Server Error: Bad Gateway for url: https://ensemble-api.open-meteo.com/v1/ensemble?latitude=33.4342&longitude=-112.0116&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FPhoenix&models=gfs_seamless&forecast_days=4",
- "last_run": "2026-12-25T02:42:39Z"
+ "status": "Running normally",
+ "last_run": "2026-12-25T09:57:02Z"
 }
