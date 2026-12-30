@@ -52,6 +52,45 @@
    "bias": 0.0,
    "spread": 2.0,
    "opened_at": "2026-12-30T06:59:34Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC31-T69",
+   "label": "Thu Dec 31: 68\u00b0 or below",
+   "side": "YES",
+   "cost": 0.02,
+   "fee": 0.0013720000000000002,
+   "qty": 10,
+   "model_p": 0.9139060903480454,
+   "edge": 0.8925340903480453,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-12-30T21:12:44Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC31-B71.5",
+   "label": "Thu Dec 31: 71\u00b0 to 72\u00b0",
+   "side": "NO",
+   "cost": 0.46,
+   "fee": 0.017388000000000004,
+   "qty": 10,
+   "model_p": 0.01,
+   "edge": 0.5126120000000001,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-12-30T21:12:44Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-26DEC31-B69.5",
+   "label": "Thu Dec 31: 69\u00b0 to 70\u00b0",
+   "side": "NO",
+   "cost": 0.55,
+   "fee": 0.017325,
+   "qty": 10,
+   "model_p": 0.07635326083559227,
+   "edge": 0.35632173916440774,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-12-30T21:12:44Z"
   }
  ],
  "closed": [
@@ -6467,6 +6506,27 @@
  ],
  "log": [
   {
+   "t": "2026-12-30T21:12:44Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 NO at 55\u00a2, Thu Dec 31: 69\u00b0 to 70\u00b0 (edge +35.6\u00a2)",
+   "amt": "-$5.50",
+   "cls": "neg"
+  },
+  {
+   "t": "2026-12-30T21:12:44Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 NO at 46\u00a2, Thu Dec 31: 71\u00b0 to 72\u00b0 (edge +51.3\u00a2)",
+   "amt": "-$4.60",
+   "cls": "neg"
+  },
+  {
+   "t": "2026-12-30T21:12:44Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 YES at 2\u00a2, Thu Dec 31: 68\u00b0 or below (edge +89.3\u00a2)",
+   "amt": "-$0.20",
+   "cls": "pos"
+  },
+  {
    "t": "2026-12-30T14:58:37Z",
    "agent": "Betting",
    "text": "Lost YES on Tue Dec 29: 65\u00b0 to 66\u00b0",
@@ -6863,27 +6923,6 @@
    "agent": "Betting",
    "text": "Lost NO on Sun Dec 20: 73\u00b0 to 74\u00b0",
    "amt": "-$5.17",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-12-21T21:14:02Z",
-   "agent": "Betting",
-   "text": "Won NO on Sun Dec 20: 75\u00b0 to 76\u00b0",
-   "amt": "+$3.64",
-   "cls": "pos"
-  },
-  {
-   "t": "2026-12-21T21:14:01Z",
-   "agent": "Betting",
-   "text": "Lost YES on Sun Dec 20: 72\u00b0 or below",
-   "amt": "-$0.32",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-12-20T16:56:37Z",
-   "agent": "Betting",
-   "text": "Paper bought 10 NO at 42\u00a2, Mon Dec 21: 71\u00b0 to 72\u00b0 (edge +47.3\u00a2)",
-   "amt": "-$4.20",
    "cls": "neg"
   }
  ],
@@ -8579,16 +8618,87 @@
   {
    "t": "2026-12-30T14:58:38Z",
    "v": 939.26
+  },
+  {
+   "t": "2026-12-30T21:12:44Z",
+   "v": 939.26
   }
  ],
  "news": {
-  "ran_at": "2026-12-30T14:58:37Z",
+  "ran_at": "2026-12-30T21:12:43Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
   "source": null
  },
- "board": [],
+ "board": [
+  {
+   "label": "Thu Dec 31: 68\u00b0 or below",
+   "p": 0.9139,
+   "ya": 0.02,
+   "na": 0.99,
+   "ey": 0.8925,
+   "en": -0.9046,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Thu Dec 31: 71\u00b0 to 72\u00b0",
+   "p": 0.01,
+   "ya": 0.55,
+   "na": 0.46,
+   "ey": -0.5573,
+   "en": 0.5126,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Thu Dec 31: 69\u00b0 to 70\u00b0",
+   "p": 0.0764,
+   "ya": 0.46,
+   "na": 0.55,
+   "ey": -0.401,
+   "en": 0.3563,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Thu Dec 31: 77\u00b0 or above",
+   "p": 0.01,
+   "ya": 0.01,
+   "na": 1.0,
+   "ey": -0.0007,
+   "en": -0.01,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Thu Dec 31: 75\u00b0 to 76\u00b0",
+   "p": 0.01,
+   "ya": 0.01,
+   "na": 1.0,
+   "ey": -0.0007,
+   "en": -0.01,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Thu Dec 31: 73\u00b0 to 74\u00b0",
+   "p": 0.01,
+   "ya": 0.02,
+   "na": 0.99,
+   "ey": -0.0114,
+   "en": -0.0007,
+   "held": false,
+   "bias": 0.0,
+   "spread": 2.0
+  }
+ ],
  "status": "Running normally",
- "last_run": "2026-12-30T14:58:38Z"
+ "last_run": "2026-12-30T21:12:44Z"
 }
