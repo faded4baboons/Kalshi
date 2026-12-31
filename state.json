@@ -78,6 +78,19 @@
    "bias": 0.0,
    "spread": 2.0,
    "opened_at": "2026-12-31T17:06:14Z"
+  },
+  {
+   "ticker": "KXHIGHTPHX-27JAN01-B74.5",
+   "label": "Fri Jan 01: 74\u00b0 to 75\u00b0",
+   "side": "NO",
+   "cost": 0.86,
+   "fee": 0.008428000000000001,
+   "qty": 10,
+   "model_p": 0.03789439408971946,
+   "edge": 0.0936776059102805,
+   "bias": 0.0,
+   "spread": 2.0,
+   "opened_at": "2026-12-31T22:46:50Z"
   }
  ],
  "closed": [
@@ -6561,6 +6574,13 @@
  ],
  "log": [
   {
+   "t": "2026-12-31T22:46:50Z",
+   "agent": "Betting",
+   "text": "Paper bought 10 NO at 86\u00a2, Fri Jan 01: 74\u00b0 to 75\u00b0 (edge +9.4\u00a2)",
+   "amt": "-$8.60",
+   "cls": "neg"
+  },
+  {
    "t": "2026-12-31T17:06:14Z",
    "agent": "Betting",
    "text": "Paper bought 10 NO at 35\u00a2, Fri Jan 01: 76\u00b0 to 77\u00b0 (edge +62.4\u00a2)",
@@ -6971,13 +6991,6 @@
    "agent": "Betting",
    "text": "Lost YES on Tue Dec 22: 59\u00b0 or below",
    "amt": "-$1.48",
-   "cls": "neg"
-  },
-  {
-   "t": "2026-12-22T17:25:35Z",
-   "agent": "Betting",
-   "text": "Paper bought 10 NO at 47\u00a2, Wed Dec 23: 54\u00b0 to 55\u00b0 (edge +32.2\u00a2)",
-   "amt": "-$4.70",
    "cls": "neg"
   }
  ],
@@ -8689,10 +8702,14 @@
   {
    "t": "2026-12-31T17:06:14Z",
    "v": 938.63
+  },
+  {
+   "t": "2026-12-31T22:46:50Z",
+   "v": 938.63
   }
  ],
  "news": {
-  "ran_at": "2026-12-31T17:06:12Z",
+  "ran_at": "2026-12-31T22:46:49Z",
   "summary": "News agent is off: add the ANTHROPIC_API_KEY secret to turn it on.",
   "days": {},
   "pause_trading": false,
@@ -8701,33 +8718,44 @@
  "board": [
   {
    "label": "Fri Jan 01: 73\u00b0 or below",
-   "p": 0.9263,
-   "ya": 0.03,
+   "p": 0.9585,
+   "ya": 0.01,
    "na": 1.0,
-   "ey": 0.8943,
-   "en": -0.9263,
-   "held": false,
+   "ey": 0.9478,
+   "en": -0.9585,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Fri Jan 01: 76\u00b0 to 77\u00b0",
    "p": 0.01,
-   "ya": 0.67,
+   "ya": 0.68,
    "na": 0.35,
-   "ey": -0.6755,
+   "ey": -0.6852,
    "en": 0.6241,
-   "held": false,
+   "held": true,
    "bias": 0.0,
    "spread": 2.0
   },
   {
    "label": "Fri Jan 01: 78\u00b0 to 79\u00b0",
    "p": 0.01,
-   "ya": 0.24,
-   "na": 0.78,
-   "ey": -0.2428,
-   "en": 0.198,
+   "ya": 0.19,
+   "na": 0.83,
+   "ey": -0.1908,
+   "en": 0.1501,
+   "held": true,
+   "bias": 0.0,
+   "spread": 2.0
+  },
+  {
+   "label": "Fri Jan 01: 74\u00b0 to 75\u00b0",
+   "p": 0.0379,
+   "ya": 0.16,
+   "na": 0.86,
+   "ey": -0.1315,
+   "en": 0.0937,
    "held": false,
    "bias": 0.0,
    "spread": 2.0
@@ -8753,19 +8781,8 @@
    "held": false,
    "bias": 0.0,
    "spread": 2.0
-  },
-  {
-   "label": "Fri Jan 01: 74\u00b0 to 75\u00b0",
-   "p": 0.0649,
-   "ya": 0.13,
-   "na": 0.94,
-   "ey": -0.073,
-   "en": -0.0089,
-   "held": false,
-   "bias": 0.0,
-   "spread": 2.0
   }
  ],
  "status": "Running normally",
- "last_run": "2026-12-31T17:06:14Z"
+ "last_run": "2026-12-31T22:46:50Z"
 }
